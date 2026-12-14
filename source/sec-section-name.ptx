@@ -16,8 +16,8 @@
 <md>
 <mrow>$n^{th}$ term of this sequence is $a + (n-1)d$ </mrow>
 <mrow> \begin{flalign*}
-a &= b+c &\\
-  &= 1+1 &\\
+a &= b+c &
+  &= 1+1 &
   &= 2  &
 \end{flalign*} </mrow>
 </md></p>
