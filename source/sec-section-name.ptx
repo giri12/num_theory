@@ -3,6 +3,26 @@
 <section xml:id="sec-section-name" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Summation of Certain Series</title>
 
-  <p> Text of section. </p>
+  <p> Text of section.
+    Some preliminaries are needed to develop concepts in this section. We will first look at 
+    simple arithmetic series. An arithmetic sequence or progression is represented as 
+ 
+    <md> a , a + d, a + 2d, a + 3d, ... , a + (n-1) d </md>
+      Here, <alert>a</alert> is the first term and the <alert>d</alert> is the
+      called as the <alert>common difference</alert>.
+    
 
-</section>
+
+<md>
+<mrow>$n^{th}$ term of this sequence is $a + (n-1)d$ </mrow>
+<mrow> \begin{flalign*}
+a &= b+c &\\
+  &= 1+1 &\\
+  &= 2  &
+\end{flalign*} </mrow>
+</md></p>
+  <p>
+    
+    
+    
+    </section>
